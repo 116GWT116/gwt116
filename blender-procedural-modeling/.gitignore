@@ -1,0 +1,28 @@
+# Blender 产物（渲染与导出不该进仓库，体积大且可重建）
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.fbx
+*.obj
+
+# 渲染输出
+_probe.png
+01_top_ortho*.png
+01b_full_top*.png
+02_three_quarter*.png
+03_macro*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/

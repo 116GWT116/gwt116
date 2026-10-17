@@ -12,6 +12,7 @@ dhu-admissions/       项目 01 · 东华招生网（单页招生网站）
   ├── index.html
   ├── images/
   └── vendor/         GSAP + ScrollTrigger
+blender-procedural-modeling/   技能 · 格点图案 → 3D 绣片复刻流水线（含四个脚本）
 .github/workflows/    自动发布：推 main → 同步到 gh-pages
 ```
 
