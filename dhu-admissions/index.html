@@ -4139,6 +4139,65 @@ button:focus-visible {
    把页脚第三列顶到 300px、文字被迫换行） */
 .footer-contact .ico-svg { width: 16px; height: 16px; display: inline-block; vertical-align: -3px; margin-right: 7px; }
 </style>
+<style>
+/* Admissions prospectus: a campus photograph facing the title page. */
+:root {
+  --accent-red: #902d37;
+  --bg-deep: #fffdf8;
+  --bg-deepest: #f6f3ec;
+}
+#hero {
+  background: #f7f4ed;
+  justify-content: flex-start !important;
+  padding: clamp(92px, 9vw, 138px) 6vw 68px !important;
+  border-bottom: 1px solid #cec8ba;
+}
+#hero .campus-cover {
+  position: absolute;
+  inset: 82px 3vw 38px 53%;
+  margin: 0;
+  border-bottom: 5px solid #902d37;
+  overflow: hidden;
+}
+.campus-cover img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center;
+}
+#hero .hero-content {
+  width: 47%; max-width: 640px !important; text-align: left !important;
+}
+#hero .hero-headline-svg { margin-left: 0; max-width: 100%; }
+#hero #heroHeading { font-size: clamp(50px, 6.3vw, 104px) !important; }
+#hero #heroSub {
+  font-family: 'Noto Serif SC', 'Songti SC', SimSun, serif !important;
+  font-size: clamp(29px, 3.2vw, 56px) !important;
+  font-weight: 600 !important; line-height: 1.28 !important;
+}
+#heroSub span { font-style: normal !important; }
+#hero #heroDesc { margin: 0 0 20px !important; line-height: 1.85 !important; }
+#hero .hero-content > div { justify-content: flex-start !important; }
+#hero #heroStats { margin-top: 32px !important; }
+#hero #heroStats > div { padding: 0 12px !important; }
+#hero #heroCta { margin-top: 20px; }
+#heroCta a { border-radius: 3px !important; }
+.hero-deco, .hero-glow-ring, .hero-particles-canvas { visibility: hidden; }
+#disciplines .disc-bento-card, #why .why-card {
+  background: #fffdf8 !important; border: 1px solid #d7d1c5 !important;
+  border-radius: 4px !important; box-shadow: none !important;
+}
+#why h2, #admissions h2, #voices h2, #faq h2, #campus .cp-head h2, .section-title {
+  font-family: 'Noto Serif SC', 'Songti SC', SimSun, serif !important;
+  font-weight: 650 !important; letter-spacing: .015em !important;
+}
+#admissions table { font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) {
+  #hero { flex-direction: column; align-items: stretch !important; padding: 92px 22px 32px !important; min-height: auto !important; }
+  #hero .hero-content { width: 100%; }
+  #hero .campus-cover { position: relative; inset: auto; order: 1; width: 100%; aspect-ratio: 16/9; margin-top: 28px; }
+  #hero #heroHeading { font-size: clamp(50px, 12vw, 72px) !important; }
+  #hero #heroDesc { font-size: 15px !important; }
+  #hero #heroStats { row-gap: 12px; }
+}
+</style>
 </head>
 <body>
 
@@ -4369,15 +4428,7 @@ button:focus-visible {
 
 <!-- Hero Section -->
 <section class="hero" id="hero" style="position:relative;overflow:hidden;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:140px 24px 100px">
-  <!-- Campus photo background -->
-  <div style="position:absolute;inset:0;z-index:0;overflow:hidden">
-    <img src="images/dhu-img-876f5899.jpeg" alt="东华大学校园" style="width:100%;height:100%;object-fit:cover;opacity:0.22;filter:saturate(0.5) brightness(1.3)" onerror="this.style.display='none'">
-    <div style="position:absolute;inset:0;background:linear-gradient(180deg,var(--bg-deepest) 0%,transparent 25%,transparent 75%,var(--bg-deepest) 100%)"></div>
-  </div>
-  <!-- Ambient glow -->
-  <div style="position:absolute;top:-30%;left:-20%;width:800px;height:800px;background:radial-gradient(circle,rgba(255,80,60,0.06) 0%,transparent 60%);pointer-events:none"></div>
-  <div style="position:absolute;bottom:-20%;right:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(196,151,74,0.04) 0%,transparent 60%);pointer-events:none"></div>
-  
+  <figure class="campus-cover"><img src="images/dhu-img-876f5899.jpeg" alt="东华大学校园" fetchpriority="high"></figure>
   <!-- Floating decorative elements -->
   <div class="hero-deco hero-deco-1" id="heroDeco1"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="8" y="8" width="24" height="24" rx="4" stroke="rgba(255,80,60,0.08)" stroke-width="1" transform="rotate(15 20 20)"></rect><rect x="14" y="14" width="12" height="12" rx="2" stroke="rgba(255,80,60,0.05)" stroke-width="0.5" transform="rotate(-10 20 20)"></rect></svg></div>
   <div class="hero-deco hero-deco-2" id="heroDeco2"><svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="12" stroke="rgba(196,151,74,0.1)" stroke-width="0.8"></circle><circle cx="18" cy="18" r="6" stroke="rgba(196,151,74,0.06)" stroke-width="0.5"></circle></svg></div>
