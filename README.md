@@ -12,15 +12,14 @@ dhu-admissions/       项目 01 · 东华招生网（单页招生网站）
   ├── index.html
   ├── images/
   └── vendor/         GSAP + ScrollTrigger
-blender-procedural-modeling/   技能 · 格点图案 → 3D 绣片复刻流水线（含四个脚本）
 .github/workflows/    自动发布：推 main → 同步到 gh-pages
 ```
 
 ## 怎么加一个新项目
 
-1. 在本仓库根目录新建英文名文件夹，例如 `xingyin/`
+1. 在本仓库根目录新建英文名文件夹
 2. 把项目文件放进去，**入口文件名必须是 `index.html`**（子目录相对路径照常写 `images/xx.png`）
-3. 在根目录 `index.html` 的作品列表里加一行（把 `plain` 行改成带 `<a href="xingyin/">` 的可点击行）
+3. 在根目录 `index.html` 的作品列表里加一行，链接到新项目目录
 4. 推送到 `main` 分支 —— GitHub Actions 会自动同步到发布分支，1-2 分钟后线上生效
 
 访问地址规则：`https://116gwt116.github.io/gwt116/<文件夹名>/`
